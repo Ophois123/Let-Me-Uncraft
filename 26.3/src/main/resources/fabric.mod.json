@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "uncraft",
+  "version": "1.0.4",
+  "icon": "assets/uncraft/icon.png",
+  "name": "Let Me Uncraft",
+  "description": "Uncraft items right in the crafting table",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "uncraft.Uncraft"
+    ],
+    "client": [
+      "uncraft.UncraftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "uncraft.mixins.json"
+  ]
+}
